@@ -1,0 +1,32 @@
+html
+30 lines
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title }}</title>
+  <style>
+    body {
+      direction: rtl;
+      text-align: right;
+      font-family: Vazirmatn, Tahoma, "Segoe UI", sans-serif;
+      max-width: 780px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      line-height: 2;
+    }
+    blockquote {
+      border-right: 3px solid #666;
+      border-left: none;
+      padding-right: 1rem;
+      margin-right: 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>
