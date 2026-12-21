@@ -1,61 +1,90 @@
-html
-30 lines
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | default: site.title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
-    body {
+    html, body {
       direction: rtl;
       text-align: right;
-      font-family: Vazirmatn, Tahoma, "Segoe UI", sans-serif;
+      font-family: "Vazirmatn", Tahoma, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+      color: #1f2328;
+    }
+
+    main {
       max-width: 780px;
       margin: 2rem auto;
-      padding: 0 1rem;
+      padding: 0 1.1rem;
       line-height: 2;
+      direction: rtl;
+      text-align: right;
     }
+
+    h1, h2, h3, h4, p {
+      direction: rtl;
+      text-align: right;
+    }
+
+    ul, ol {
+      direction: rtl;
+      text-align: right;
+      list-style-position: outside;
+      padding-right: 1.6rem;
+      padding-left: 0;
+      margin-top: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    li {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: isolate;
+      margin-bottom: 0.4rem;
+    }
+
+    li::marker {
+      unicode-bidi: isolate;
+    }
+
     blockquote {
       border-right: 3px solid #666;
       border-left: none;
       padding-right: 1rem;
-      margin-right: 0;
+      padding-left: 0;
+      margin: 1rem 0;
+      direction: rtl;
+      text-align: right;
     }
-  ul, ol {
-  padding-right: 1.5rem;
-  padding-left: 0;
-}
-code {
-  direction: ltr;
-  unicode-bidi: isolate;
-}
-        ul, ol {
-          list-style-position: outside;
-          padding-right: 1.5rem;
-          padding-left: 0;
-          direction: rtl;
-          text-align: right;
-        }
-        li {
-          direction: rtl;
-          text-align: right;
-        }
-        code {
-          direction: ltr;
-          unicode-bidi: isolate;
-        }
-css
-9 lines
-li {
-  direction: rtl;
-  unicode-bidi: isolate;
-  text-align: right;
-}
-a, code {
-  direction: ltr;
-  unicode-bidi: isolate;
-}</style>
+
+    code {
+      direction: ltr;
+      unicode-bidi: isolate;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background-color: #f3f4f6;
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+    }
+
+    a {
+      direction: ltr;
+      unicode-bidi: isolate;
+      overflow-wrap: anywhere;
+    }
+
+    pre {
+      direction: ltr;
+      text-align: left;
+      overflow-x: auto;
+    }
+  </style>
 </head>
 <body>
   <main>
