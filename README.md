@@ -10,10 +10,10 @@
 
 ## شبکه‌ها و مراجع رسمی
 
-- <bdi>GitHub: https://github.com/singlesingerir</bdi>
-- <bdi>Telegram: https://t.me/singlesingerir</bdi>
-- <bdi>Eitaa: https://eitaa.com/singlesingerir</bdi>
-- <bdi>TikTok: https://www.tiktok.com/@singlesinger.ir</bdi>
+- [گیت‌هاب](https://github.com/singlesingerir) — `singlesingerir`
+- [تلگرام](https://t.me/singlesingerir) — `singlesingerir`
+- [ایتا](https://eitaa.com/singlesingerir) — `singlesingerir`
+- [تیک‌تاک](https://www.tiktok.com/@singlesinger.ir) — `@singlesinger.ir`
 
 ## ساختار آرشیو
 
