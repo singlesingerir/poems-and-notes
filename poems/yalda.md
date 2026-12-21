@@ -1,3 +1,9 @@
+markdown
+4 lines
+---
+layout: default
+title: "شعر یلدا | وحید ی. ح."
+---
 # شعر یلدا
 
 **نویسنده:** وحید ی. ح. (Singlesinger | وحید شاعر تنها)  
