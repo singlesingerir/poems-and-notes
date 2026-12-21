@@ -10,12 +10,13 @@
 
 ## شبکه‌ها و مراجع رسمی
 
-- [گیت‌هاب](https://github.com/singlesingerir) — `singlesingerir`
-- [تلگرام](https://t.me/singlesingerir) — `singlesingerir`
-- [ایتا](https://eitaa.com/singlesingerir) — `singlesingerir`
-- [تیک‌تاک](https://www.tiktok.com/@singlesinger.ir) — `@singlesinger.ir`
+- [گیت‌هاب](https://github.com/singlesingerir) — <bdi>singlesingerir</bdi>
+- [تلگرام](https://t.me/singlesingerir) — <bdi>singlesingerir</bdi>
+- [ایتا](https://eitaa.com/singlesingerir) — <bdi>singlesingerir</bdi>
+- [تیک‌تاک](https://www.tiktok.com/@singlesinger.ir) — <bdi>@singlesinger.ir</bdi>
 
 ## ساختار آرشیو
 
 - پوشه <bdi>poems/</bdi> — شعرها (هر اثر در یک فایل مارک‌داون با پسوند md و تاریخ)
+  - [شعر یلدا](poems/yalda.html)
 - پوشه <bdi>articles/</bdi> — مقالات و یادداشت‌های پژوهشی
