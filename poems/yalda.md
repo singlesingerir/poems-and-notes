@@ -60,7 +60,7 @@
     <a href="../index.html">بازگشت به صفحه اصلی</a> |
     <a href="https://eitaa.com/singlesingerir">ایتا</a> |
     <a href="https://t.me/singlesingerir">تلگرام</a> |
-    <a href="https://www.tiktok.com/@singlesinger.ir">تیک‌تاک</a>
+    <a href="https://www.tiktok.com/@singlesingerir">تیک‌تاک</a>
   </p>
 
   <script type="application/ld+json">
