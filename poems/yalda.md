@@ -16,7 +16,9 @@
     <strong>نویسنده:</strong> وحید ی. ح. (وحید شاعر تنها — Singlesinger)<br>
     <strong>شناسه:</strong> singlesingerir<br>
     <strong>برچسب:</strong> #وحید_ی_ح<br>
-    <strong>تاریخ ثبت:</strong> 2026-12-21
+    <p>
+  <strong>تاریخ ثبت (شمسی):</strong> ۳۰ آذر ۱۴۰۵ — صبح<br>
+  <strong>تاریخ ثبت (میلادی):</strong> ۲۱ دسامبر ۲۰۲۶ — صبح (به وقت ایران)
   </p>
 
   <hr>
@@ -69,7 +71,7 @@
       "alternateName": ["Singlesinger", "singlesingerir"],
       "url": "https://singlesingerir.github.io/poems-and-notes/"
     },
-    "datePublished": "2026-12-21",
+    "datePublished": "2026-12-21T08:00:00+03:30"
     "inLanguage": "fa",
     "description": "شعر یلدا از وحید ی. ح. (وحید شاعر تنها — Singlesinger)، بازآفرینی از حافظ."
   }
