@@ -3,11 +3,15 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "وحید شاعر تنها",
-  "alternateName": ["Singlesinger", "singlesingerir"],
+  "alternateName": ["Singlesinger", "singlesingerir", "وحید ی. ح."],
   "image": "https://singlesingerir.github.io/poems-and-notes/vahid-shaer-tanha-singlesinger.jpg",
+  "description": "پژوهشگر تغذیه و درمان، شاعر و نویسنده",
+  "url": "https://singlesingerir.github.io/poems-and-notes/",
   "sameAs": [
     "https://eitaa.com/singlesingerir",
-    "https://t.me/singlesingerir"
+    "https://t.me/singlesingerir",
+    "https://www.tiktok.com/@singlesinger.ir",
+    "https://github.com/singlesingerir"
   ]
 }
 </script>
@@ -19,8 +23,6 @@
 **نشانه‌های هویتی:** `#وحید_ی_ح` | وحید ی. ح.
 
 <img src="vahid-shaer-tanha-singlesinger.jpg" alt="وحید شاعر تنها - Singlesinger - پژوهشگر تغذیه و درمان و شاعر" width="200">
-
-عکس: وحید شاعر تنها | Singlesinger — فایل: `vahid-shaer-tanha-singlesinger.jpg`
 
 پژوهشگر تغذیه و درمان (شاگرد دکتر سید علی ابوالحبیب، ۱۳۸۹)، شاعر، نویسنده و علاقه‌مند به کوهنوردی و بدنسازی طبیعی.
 
@@ -37,4 +39,7 @@
 
 - پوشه `poems/` — شعرها (هر اثر در یک فایل مارک‌داون با پسوند md و تاریخ)
 - پوشه `articles/` — مقالات و یادداشت‌های پژوهشی
-  - [شعر یلدا](poems/yalda.html)
+
+## شعر یلدا
+
+- [شعر یلدا](poems/yalda.html)
