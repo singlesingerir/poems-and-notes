@@ -33,7 +33,7 @@
 - [گیت‌هاب — singlesingerir](https://github.com/singlesingerir)
 - [تلگرام — singlesingerir](https://t.me/singlesingerir)
 - [ایتا — singlesingerir](https://eitaa.com/singlesingerir)
-- [تیک‌تاک — @singlesinger.ir](https://www.tiktok.com/@singlesingerir)
+- [تیک‌تاک — @singlesingerir](https://www.tiktok.com/@singlesingerir)
 
 ## ساختار آرشیو
 
