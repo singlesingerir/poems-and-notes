@@ -1,3 +1,17 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "وحید شاعر تنها",
+  "alternateName": ["Singlesinger", "singlesingerir"],
+  "image": "https://singlesingerir.github.io/poems-and-notes/vahid-shaer-tanha-singlesinger.jpg",
+  "sameAs": [
+    "https://eitaa.com/singlesingerir",
+    "https://t.me/singlesingerir"
+  ]
+}
+</script>
+
 # وحید شاعر تنها | Singlesinger
 
 **نام مستعار:** Singlesinger | وحید شاعر تنها  
