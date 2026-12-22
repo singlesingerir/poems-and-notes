@@ -1,39 +1,79 @@
----
-layout: default
-title: "شعر یلدا | وحید ی. ح."
----
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شعر یلدا | وحید شاعر تنها — Singlesinger</title>
+  <meta name="description" content="شعر یلدا از وحید ی. ح. (وحید شاعر تنها — Singlesinger)، شاعر و پژوهشگر تغذیه و درمان. بازآفرینی از حافظ.">
+  <meta name="author" content="وحید ی. ح. — وحید شاعر تنها">
+  <meta name="keywords" content="شعر یلدا, وحید شاعر تنها, Singlesinger, وحید ی. ح., شعر فارسی, بازآفرینی از حافظ">
+</head>
+<body>
 
-# شعر یلدا
+  <h1>شعر یلدا</h1>
 
-- **نویسنده:** وحید ی. ح. (وحید شاعر تنها — Singlesinger)
-- **شناسه:** `singlesingerir`
-- **برچسب:** `#وحید_ی_ح`
-- **تاریخ ثبت:** 2026-12-21
+  <p>
+    <strong>نویسنده:</strong> وحید ی. ح. (وحید شاعر تنها — Singlesinger)<br>
+    <strong>شناسه:</strong> singlesingerir<br>
+    <strong>برچسب:</strong> #وحید_ی_ح<br>
+    <strong>تاریخ ثبت:</strong> 2026-12-21
+  </p>
 
----
+  <hr>
 
-پیش از آنکه سایه‌ای جا خوش کند  
-هر سحر وعده‌ی فردا می‌دهد.
+  <p>
+    پیش از آنکه سایه‌ای جا خوش کند<br>
+    هر سحر وعده‌ی فردا می‌دهد...
+  </p>
 
-شب یلدا، قشنگ‌ترین شب رهایی از تاریکی‌های طولانی مبارک.
+  <p>
+    یلدا، دل‌نشین‌ترین شب رهایی از تاریکی‌های بی‌پایان، مبارک باد.<br>
+    پایان طولانی‌ترین شبِ تاریخ فرا رسیده<br>
+    و نور، مژده‌ی آزادی می‌دهد.<br>
+    سپیده‌دم سینه‌ی شب را شکافته<br>
+    و لبخندِ مهربانِ خورشید، جاودانه خواهد شد.
+  </p>
 
-عصر آکواریوس، عصر عریان شدن حقایق؛  
-پایان طولانی‌ترین شب تاریخ بشریت.
+  <p>
+    گرد خاک ثم اسبان سیه بختی ما<br>
+    با نم ابر بهارانه نهان خواهد شد...
+  </p>
 
-به پایان آمد این دفتر؛  
-نور آمد، و نور آمد، و نور آمد...
+  <p>
+    عالم پیر دگر باره جوان خواهد شد...<br>
+    نفس باد صبا مشک فشان خواهد شد...<br>
+    <em>(از حافظ)</em>
+  </p>
 
-حکایت از سیاهی همچنان باقی‌ست
+  <p>
+    <strong>شاعر تنها: وحید ی. ح.</strong>
+  </p>
 
-... متن شعر ...
+  <hr>
 
-<p><em>این شعر بازآفرینی‌ای از مطلع و فضای غزل حافظ است.</em></p>
+  <p>
+    <a href="../index.html">بازگشت به صفحه اصلی</a> |
+    <a href="https://eitaa.com/singlesingerir">کانال ایتا — singlesingerir</a> |
+    <a href="https://t.me/singlesingerir">تلگرام — singlesingerir</a> |
+    <a href="https://www.tiktok.com/@singlesinger.ir">تیک‌تاک — @singlesinger.ir</a>
+  </p>
 
-<p><a href="../index.html">بازگشت به صفحه اصلی</a></p>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "شعر یلدا",
+    "author": {
+      "@type": "Person",
+      "name": "وحید شاعر تنها",
+      "alternateName": ["Singlesinger", "singlesingerir"],
+      "url": "https://singlesingerir.github.io/poems-and-notes/"
+    },
+    "datePublished": "2026-12-21",
+    "inLanguage": "fa",
+    "description": "شعر یلدا از وحید ی. ح. (وحید شاعر تنها — Singlesinger)، بازآفرینی از حافظ."
+  }
+  </script>
 
-**وحید ی. ح.**  
-`#وحید_ی_ح`
-
----
-
-[بازگشت به صفحه اصلی](../)
+</body>
+</html>
