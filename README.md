@@ -10,7 +10,7 @@
   "sameAs": [
     "https://eitaa.com/singlesingerir",
     "https://t.me/singlesingerir",
-    "https://www.tiktok.com/@singlesinger.ir",
+    "https://www.tiktok.com/@singlesingerir",
     "https://github.com/singlesingerir"
   ]
 }
@@ -33,7 +33,7 @@
 - [گیت‌هاب — singlesingerir](https://github.com/singlesingerir)
 - [تلگرام — singlesingerir](https://t.me/singlesingerir)
 - [ایتا — singlesingerir](https://eitaa.com/singlesingerir)
-- [تیک‌تاک — @singlesinger.ir](https://www.tiktok.com/@singlesinger.ir)
+- [تیک‌تاک — @singlesinger.ir](https://www.tiktok.com/@singlesingerir)
 
 ## ساختار آرشیو
 
