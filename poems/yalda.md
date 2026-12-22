@@ -7,6 +7,7 @@
   <meta name="description" content="شعر یلدا از وحید ی. ح. (وحید شاعر تنها — Singlesinger)، شاعر و پژوهشگر تغذیه و درمان. بازآفرینی از حافظ.">
   <meta name="author" content="وحید ی. ح. — وحید شاعر تنها">
   <meta name="keywords" content="شعر یلدا, وحید شاعر تنها, Singlesinger, وحید ی. ح., شعر فارسی, بازآفرینی از حافظ">
+  <link rel="canonical" href="https://singlesingerir.github.io/poems-and-notes/poems/yalda.html">
 </head>
 <body>
 
@@ -15,10 +16,12 @@
   <p>
     <strong>نویسنده:</strong> وحید ی. ح. (وحید شاعر تنها — Singlesinger)<br>
     <strong>شناسه:</strong> singlesingerir<br>
-    <strong>برچسب:</strong> #وحید_ی_ح<br>
-    <p>
-  <strong>تاریخ ثبت (شمسی):</strong> ۳۰ آذر ۱۴۰۵ — صبح<br>
-  <strong>تاریخ ثبت (میلادی):</strong> ۲۱ دسامبر ۲۰۲۶ — صبح (به وقت ایران)
+    <strong>برچسب:</strong> #وحید_ی_ح
+  </p>
+
+  <p>
+    <strong>تاریخ ثبت (شمسی):</strong> ۳۰ آذر ۱۴۰۵ — صبح<br>
+    <strong>تاریخ ثبت (میلادی):</strong> ۲۱ دسامبر ۲۰۲۶ — صبح (به وقت ایران)
   </p>
 
   <hr>
@@ -55,9 +58,9 @@
 
   <p>
     <a href="../index.html">بازگشت به صفحه اصلی</a> |
-    <a href="https://eitaa.com/singlesingerir">کانال ایتا — singlesingerir</a> |
-    <a href="https://t.me/singlesingerir">تلگرام — singlesingerir</a> |
-    <a href="https://www.tiktok.com/@singlesinger.ir">تیک‌تاک — @singlesinger.ir</a>
+    <a href="https://eitaa.com/singlesingerir">ایتا</a> |
+    <a href="https://t.me/singlesingerir">تلگرام</a> |
+    <a href="https://www.tiktok.com/@singlesinger.ir">تیک‌تاک</a>
   </p>
 
   <script type="application/ld+json">
@@ -71,7 +74,7 @@
       "alternateName": ["Singlesinger", "singlesingerir"],
       "url": "https://singlesingerir.github.io/poems-and-notes/"
     },
-    "datePublished": "2026-12-21T08:00:00+03:30"
+    "datePublished": "2026-12-21T08:00:00+03:30",
     "inLanguage": "fa",
     "description": "شعر یلدا از وحید ی. ح. (وحید شاعر تنها — Singlesinger)، بازآفرینی از حافظ."
   }
