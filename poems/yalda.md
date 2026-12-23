@@ -61,7 +61,8 @@
     <a href="https://eitaa.com/singlesingerir">ایتا</a> |
     <a href="https://t.me/singlesingerir">تلگرام</a> |
     <a href="https://www.tiktok.com/@singlesingerir">تیک‌تاک</a>
-  </p>
+  <a href="https://www.aparat.com/shorts/2135561268089270272">تماشای ویدیوی شعر یلدا در آپارات</a></p>
+  
 
   <script type="application/ld+json">
   {
