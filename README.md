@@ -36,6 +36,7 @@
 - [تلگرام — singlesingerir](https://t.me/singlesingerir)
 - [ایتا — singlesingerir](https://eitaa.com/singlesingerir)
 - [تیک‌تاک — @singlesingerir](https://www.tiktok.com/@singlesingerir)
+- [آپارات — @singlesingerir](https://www.aparat.com/singlesingerir)
 
 ## ساختار آرشیو
 
