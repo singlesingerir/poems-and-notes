@@ -23,6 +23,7 @@
 **نشانه‌های هویتی:** `#وحید_ی_ح` | وحید ی. ح.
 
 <img src="vahid-shaer-tanha-singlesinger.jpg" alt="وحید شاعر تنها - Singlesinger - پژوهشگر تغذیه و درمان و شاعر" width="200">
+<img src="vahid-shaer-tanha-singlesinger-2.jpg" alt="وحید شاعر تنها - Singlesinger - عکس دوم" width="200">
 
 پژوهشگر تغذیه و درمان (شاگرد دکتر سید علی ابوالحبیب، ۱۳۸۹)، شاعر، نویسنده و علاقه‌مند به کوهنوردی و بدنسازی طبیعی.
 
