@@ -14,6 +14,8 @@
     "https://github.com/singlesingerir"
   ]
 }
+"https://www.aparat.com/singlesingerir"
+]
 </script>
 
 # وحید شاعر تنها | Singlesinger
