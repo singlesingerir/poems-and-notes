@@ -8,12 +8,13 @@
   "description": "پژوهشگر تغذیه و درمان، شاعر و نویسنده",
   "url": "https://singlesingerir.github.io/poems-and-notes/",
   "sameAs": [
-  "https://eitaa.com/singlesingerir",
-  "https://t.me/singlesingerir",
-  "https://www.tiktok.com/@singlesingerir",
-  "https://github.com/singlesingerir",
-  "https://www.aparat.com/singlesingerir"
-]
+    "https://eitaa.com/singlesingerir",
+    "https://t.me/singlesingerir",
+    "https://www.tiktok.com/@singlesingerir",
+    "https://github.com/singlesingerir",
+    "https://www.aparat.com/singlesingerir"
+  ]
+}
 </script>
 
 # وحید شاعر تنها | Singlesinger
